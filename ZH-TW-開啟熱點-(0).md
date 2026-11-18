@@ -13,10 +13,10 @@
 
 `HotspotOnBoot`
 
-在 COMMA 中插入 USIM 卡時自動開啟熱點的功能
+SIM 就緒且行動數據已連線時，自動開啟已儲存的 Wi-Fi 熱點並分享上網；手動關閉熱點會暫停本次開機的自動開啟。
 
 <!-- CARROT:AUTO:BEGIN HotspotOnBoot -->
-<!-- CARROT:AUTO:SOURCE facts="4b081fdc1bed47bc10f2f78648c7e3b6f0f3574f7efa39a22858c394d99790d5" semantic="f60b11ad1a9e01c9a2140827ce36a15ff5fc686b902d45a7c578afb846582f96" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="fa18e51d54b1caf70996d244b74fe595f55b78787f3b04af1665d9dc6cc3a5e9" semantic="483a8e450bc5248e62520b76fc55c79fad20bff0753ad2f7a1540169a0b7c434" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **型別:** 開關
 - **預設值:** `0`

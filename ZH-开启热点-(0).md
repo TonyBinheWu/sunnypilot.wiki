@@ -13,10 +13,10 @@
 
 `HotspotOnBoot`
 
-在 COMMA 中插入 USIM 卡时自动开启热点的功能
+SIM 就绪且移动数据已连接时，自动开启已保存的 Wi-Fi 热点并共享互联网；手动关闭热点会暂停本次开机的自动开启。
 
 <!-- CARROT:AUTO:BEGIN HotspotOnBoot -->
-<!-- CARROT:AUTO:SOURCE facts="b5e99864e8b79ced4d30df363e23788dcaaf3390dade6f224977d978ca8e0fd1" semantic="f60b11ad1a9e01c9a2140827ce36a15ff5fc686b902d45a7c578afb846582f96" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="e82f5b81680c38388d3410c7eb1c9aa0350de6b7168672a10b9eeb46a5bc7a7b" semantic="483a8e450bc5248e62520b76fc55c79fad20bff0753ad2f7a1540169a0b7c434" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

@@ -13,10 +13,10 @@
 
 `HotspotOnBoot`
 
-Feature to automatically enable hotspot when a USIM is inserted in COMMA
+Automatically starts the saved Wi-Fi hotspot and shares Internet when the SIM and cellular data connection are ready. Manually turning tethering off pauses automatic startup for this boot.
 
 <!-- CARROT:AUTO:BEGIN HotspotOnBoot -->
-<!-- CARROT:AUTO:SOURCE facts="d77a1734cbc66e6bdd936dec2762a0c273635f80f2a7fdac1c4a9dd1d8e9be37" semantic="f60b11ad1a9e01c9a2140827ce36a15ff5fc686b902d45a7c578afb846582f96" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="ff6216f4ca2c64c5c50f391590632893490b0a340b7e726ea7003c62e81bed9f" semantic="483a8e450bc5248e62520b76fc55c79fad20bff0753ad2f7a1540169a0b7c434" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `0`
