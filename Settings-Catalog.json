@@ -1,7 +1,7 @@
 {
   "catalogCommit": "cb273029f9ad983aa57e52ae2ac00dd85b02d75e",
-  "contentHash": "51866af66851e7b80d40bb3a3cae39dafb80acd2eafae0df43dd6e1b51b5b49a",
-  "generatedAt": "2026-11-18T09:43:43Z",
+  "contentHash": "6f03607583edb67168405c7185cb704190461aacffc8f3c9fa027c16f70e257e",
+  "generatedAt": "2026-11-18T09:44:35Z",
   "locales": [
     "ko",
     "en",
@@ -302,8 +302,8 @@
       "hash": "8be8233ade2cd43ccc32d0d060716a5ece1c7c0ea5585ea7a44e31c46128da61"
     },
     "EN-Enable-HotSpot(0).md": {
-      "bytes": 2027,
-      "hash": "0df12ee85921208d6ae43e4fb8ce086ea05ff3d64752d9e8e3fea29763fcc473"
+      "bytes": 2327,
+      "hash": "bae02b78fe482f6055254b99aa1de7a58d6f440c4870f21858be02addb84351e"
     },
     "EN-Enable-Software-menu.md": {
       "bytes": 1890,
@@ -1346,8 +1346,8 @@
       "hash": "02c54347ae5abcc7e9937d4e1b0d29d39219c4210df8c662cfdc96bc93c6aaeb"
     },
     "KO-부팅시-핫스팟켜기.md": {
-      "bytes": 2167,
-      "hash": "b5cac620e30fae6236f2e9e53a89b9db0a3f9f49cc0ffcbcef7cb7f2958a1e04"
+      "bytes": 2559,
+      "hash": "19d89a45ebfe076e63dfee15f6c0ab3b8d05e8f83baf4ff4bed6748e750d691a"
     },
     "KO-사고방지턱-감속완료시간시점(1s).md": {
       "bytes": 2193,
@@ -2610,8 +2610,8 @@
       "hash": "5144c613676564f929229fcb5e30ba93096f023a47206b0abf5849c6ebf50a56"
     },
     "ZH-TW-開啟熱點-(0).md": {
-      "bytes": 1845,
-      "hash": "6330746840d6547b18f9d1788679fb374e2009f487e76bff849e945c8ea42093"
+      "bytes": 2252,
+      "hash": "c94de9c8d8ba56dca04931c0ce58f449379fe30e2e842f597427d1335a9fcfc4"
     },
     "ZH-TW-開啟角雷達-(0).md": {
       "bytes": 1995,
@@ -3042,8 +3042,8 @@
       "hash": "cf5046d47aee5daa383d23149fbb13f8451682a401273da629db855db8e47ee4"
     },
     "ZH-开启热点-(0).md": {
-      "bytes": 1208,
-      "hash": "a0d23c0c25bf12206dbbbab61fddcbb5e758f329295450b8e329f2ad0b744ade"
+      "bytes": 2240,
+      "hash": "1412798ebe9d6e40cfbb954c61e59d1c8e799a81fda62c9a003f2a836f6ab72e"
     },
     "ZH-开启角雷达-(0).md": {
       "bytes": 1170,
@@ -3487,8 +3487,8 @@
     }
   },
   "review": {
-    "current": 48,
-    "needs_review": 169
+    "current": 49,
+    "needs_review": 168
   },
   "schemaVersion": 1,
   "settings": {
@@ -6506,28 +6506,28 @@
           "anchor": "HotspotOnBoot",
           "factsHash": "ff6216f4ca2c64c5c50f391590632893490b0a340b7e726ea7003c62e81bed9f",
           "page": "EN-Enable-HotSpot(0).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "ko": {
           "anchor": "HotspotOnBoot",
           "factsHash": "1d52ce16a17fab84a2fc4f06123eeec4b1511523aaf94d0bb5cb7377174917e6",
           "page": "KO-부팅시-핫스팟켜기.md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh": {
           "anchor": "HotspotOnBoot",
           "factsHash": "e82f5b81680c38388d3410c7eb1c9aa0350de6b7168672a10b9eeb46a5bc7a7b",
           "page": "ZH-开启热点-(0).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         },
         "zh-tw": {
           "anchor": "HotspotOnBoot",
           "factsHash": "fa18e51d54b1caf70996d244b74fe595f55b78787f3b04af1665d9dc6cc3a5e9",
           "page": "ZH-TW-開啟熱點-(0).md",
-          "reviewStatus": "needs_review"
+          "reviewStatus": "current"
         }
       },
-      "reviewStatus": "needs_review",
+      "reviewStatus": "current",
       "semanticHash": "483a8e450bc5248e62520b76fc55c79fad20bff0753ad2f7a1540169a0b7c434"
     },
     "HyundaiCameraSCC": {
