@@ -230,6 +230,7 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 
 ##### 차간거리
 
+- [주행 플래너](https://github.com/ajouatom/openpilot/wiki/KO-%EC%A3%BC%ED%96%89-%ED%94%8C%EB%9E%98%EB%84%88) — `DrivingPlannerMode`
 - [갭 단계 수](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B0%AD-%EB%8B%A8%EA%B3%84-%EC%88%98) — `CruiseGapLevels`
 - [TF(1): 차량간격시간1x0.01s(110)](https://github.com/ajouatom/openpilot/wiki/KO-TF%281%29-%EC%B0%A8%EB%9F%89%EA%B0%84%EA%B2%A9%EC%8B%9C%EA%B0%841x0.01s%28110%29) — `TFollowGap1`
 - [TF(2): 차량간격시간2x0.01s(120)](https://github.com/ajouatom/openpilot/wiki/KO-TF%282%29-%EC%B0%A8%EB%9F%89%EA%B0%84%EA%B2%A9%EC%8B%9C%EA%B0%842x0.01s%28120%29) — `TFollowGap2`
@@ -609,6 +610,7 @@ Per-setting pages generated from the current settings catalog.
 
 ##### Follow Gap
 
+- [Driving planner](https://github.com/ajouatom/openpilot/wiki/EN-Driving-planner) — `DrivingPlannerMode`
 - [Gap cycle levels](https://github.com/ajouatom/openpilot/wiki/EN-Gap-cycle-levels) — `CruiseGapLevels`
 - [TF(1): TimeFollow1x0.01s(110)](https://github.com/ajouatom/openpilot/wiki/EN-TF%281%29-TimeFollow1x0.01s%28110%29) — `TFollowGap1`
 - [TF(2): TimeFollow2x0.01s(120)](https://github.com/ajouatom/openpilot/wiki/EN-TF%282%29-TimeFollow2x0.01s%28120%29) — `TFollowGap2`
@@ -988,6 +990,7 @@ Per-setting pages generated from the current settings catalog.
 
 ##### 车距
 
+- [驾驶规划器](https://github.com/ajouatom/openpilot/wiki/ZH-%E9%A9%BE%E9%A9%B6%E8%A7%84%E5%88%92%E5%99%A8) — `DrivingPlannerMode`
 - [车距循环级数](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%BD%A6%E8%B7%9D%E5%BE%AA%E7%8E%AF%E7%BA%A7%E6%95%B0) — `CruiseGapLevels`
 - [跟车时间(1): TimeFollow1x0.01s(110)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%B7%9F%E8%BD%A6%E6%97%B6%E9%97%B4%281%29-TimeFollow1x0.01s%28110%29) — `TFollowGap1`
 - [跟车时间(2): TimeFollow2x0.01s(120)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%B7%9F%E8%BD%A6%E6%97%B6%E9%97%B4%282%29-TimeFollow2x0.01s%28120%29) — `TFollowGap2`
@@ -1367,6 +1370,7 @@ Per-setting pages generated from the current settings catalog.
 
 ##### 車距
 
+- [駕駛規劃器](https://github.com/ajouatom/openpilot/wiki/ZH-TW-%E9%A7%95%E9%A7%9B%E8%A6%8F%E5%8A%83%E5%99%A8) — `DrivingPlannerMode`
 - [車距迴圈級數](https://github.com/ajouatom/openpilot/wiki/ZH-TW-%E8%BB%8A%E8%B7%9D%E8%BF%B4%E5%9C%88%E7%B4%9A%E6%95%B8) — `CruiseGapLevels`
 - [跟車時間(1): TimeFollow1x0.01s(110)](https://github.com/ajouatom/openpilot/wiki/ZH-TW-%E8%B7%9F%E8%BB%8A%E6%99%82%E9%96%93%281%29-TimeFollow1x0.01s%28110%29) — `TFollowGap1`
 - [跟車時間(2): TimeFollow2x0.01s(120)](https://github.com/ajouatom/openpilot/wiki/ZH-TW-%E8%B7%9F%E8%BB%8A%E6%99%82%E9%96%93%282%29-TimeFollow2x0.01s%28120%29) — `TFollowGap2`

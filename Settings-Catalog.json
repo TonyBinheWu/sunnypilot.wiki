@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "062544e50681c48709d2c7e31f9c9a7f3fdab5cd",
-  "contentHash": "7b007de022c7a569376ddaee4a4a7007a7b90664b20c2dc4cda7e54643e1461c",
-  "generatedAt": "2026-11-23T13:52:51Z",
+  "catalogCommit": "4bb95ba1a85bb364ecf5bb9a33708c70309ed9c9",
+  "contentHash": "dbbae9d81ad1489327886b546d2b05cf07bcc6750b1e02f8643d02e26facbb34",
+  "generatedAt": "2026-11-24T04:05:19Z",
   "locales": [
     "ko",
     "en",
@@ -280,6 +280,10 @@
     "EN-Driving-Screen-Layout(C4).md": {
       "bytes": 2711,
       "hash": "726d37796f98ef0198a6cc5353a3eca7c83be8b2403e72c81d24d1a125f2f8d3"
+    },
+    "EN-Driving-planner.md": {
+      "bytes": 1268,
+      "hash": "b20619ca5aa1c44594646689663f989dc56e690000151ccc99da492b4ca06975"
     },
     "EN-DrivingMode-Auto.md": {
       "bytes": 2768,
@@ -1537,6 +1541,10 @@
       "bytes": 2256,
       "hash": "1e2cad201b93cd8de7180ec62ac825d510831444265083bc962de09534205da9"
     },
+    "KO-주행-플래너.md": {
+      "bytes": 1316,
+      "hash": "8c1f4c72e2b12cfd0ae02a996146df298e0de22a4cc7c5f1c564cd8e239b210a"
+    },
     "KO-주행중-화면밝기(100-).md": {
       "bytes": 1840,
       "hash": "9056779c58faa90ebd2c227583f14cd7a4ae681db202338271ada2dffaa0fb88"
@@ -1754,8 +1762,8 @@
       "hash": "c36b52d2f81711770bb6532877ab8c359e6f5d670cc0ff058db0b0c834b7e810"
     },
     "Settings-Catalog.md": {
-      "bytes": 147297,
-      "hash": "a6eebcba0b3350fbb91c0959ddf06e344fe0eb78ba5b77957838c14735b069af"
+      "bytes": 147824,
+      "hash": "9c84bde7b7703febd0deb9e973c1e7cd28cf99e0e20e6a701f54d2ea6fc01b05"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 2106,
@@ -2721,6 +2729,10 @@
       "bytes": 2322,
       "hash": "38addade9803c96a68e90cc6fd5d2986aa65d2bc140d7fa3ebec76ba1246d316"
     },
+    "ZH-TW-駕駛規劃器.md": {
+      "bytes": 1374,
+      "hash": "175cfb5e6c17a93acf0e12fdfddecc13756a898ed8c557ce7aa268a65c8b76d1"
+    },
     "ZH-上路自动激活.md": {
       "bytes": 1144,
       "hash": "7b189ca157ced5f00c5fa07d4c2cf50673fac786d74009d6bf04755cf7690e7f"
@@ -3500,11 +3512,15 @@
     "ZH-驾驶模式-自动.md": {
       "bytes": 2319,
       "hash": "7ce71ff11424f8ae17f1596159da398c8672f98892b8cee1421d24b954802314"
+    },
+    "ZH-驾驶规划器.md": {
+      "bytes": 1281,
+      "hash": "e0471b3ede1452cfb5f32a1b257e8b812faf7e7dd974671bb5df263f34b49cdb"
     }
   },
   "review": {
     "current": 48,
-    "needs_review": 170
+    "needs_review": 171
   },
   "schemaVersion": 1,
   "settings": {
@@ -6297,6 +6313,37 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "41de43ecd7b558bf3408066b776219f5a1367f4ed91a5aae8a31995a4f0b821a"
+    },
+    "DrivingPlannerMode": {
+      "group": "CRUISE_GAP",
+      "locales": {
+        "en": {
+          "anchor": "DrivingPlannerMode",
+          "factsHash": "2061331f0068226e6e6ba2604936491c2ed530ef54c5fd6b03a053dd3b38d899",
+          "page": "EN-Driving-planner.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "DrivingPlannerMode",
+          "factsHash": "10a3e1bbe47745fac933893a6bcdb51d89ed080f74b7d971b7e322ca38eca401",
+          "page": "KO-주행-플래너.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "DrivingPlannerMode",
+          "factsHash": "5e82b429a8ea62f16647ea3f749c649fa28dac7e815675d2ddfd0130d4efcd90",
+          "page": "ZH-驾驶规划器.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh-tw": {
+          "anchor": "DrivingPlannerMode",
+          "factsHash": "f9c0ccccab4c0ed330032097da754fc0f3d2d60b51afb3ce39af06a528baf448",
+          "page": "ZH-TW-駕駛規劃器.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "3494c7c75b730e76eb58fd11220f83d946591f9cad5f0ba9154b2c8f2ae2c08d"
     },
     "DynamicTFollowLC": {
       "group": "CRUISE_GAP",
