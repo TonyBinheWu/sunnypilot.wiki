@@ -16,13 +16,13 @@
 다음 주행부터 적용
 
 <!-- CARROT:AUTO:BEGIN DrivingPlannerMode -->
-<!-- CARROT:AUTO:SOURCE facts="10a3e1bbe47745fac933893a6bcdb51d89ed080f74b7d971b7e322ca38eca401" semantic="3494c7c75b730e76eb58fd11220f83d946591f9cad5f0ba9154b2c8f2ae2c08d" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="537e39bd5b0c049d49741e88e974f140b060c9b21a046c3714e7b450ea276a03" semantic="3b684995edeefc159a94a34274a29bf4f2b0d6ec8735dc87db97d54ecb174579" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 선택
 - **기본값:** CarrotPlanner (`0`)
-- **범위:** CarrotPlanner (`0`) ~ openpilot Autospeed (`1`)
+- **범위:** CarrotPlanner (`0`) ~ 순수 비전 E2E (실험) (`2`)
 - **변경 단위:** `1`
-- **선택지:** `0` CarrotPlanner, `1` openpilot Autospeed
+- **선택지:** `0` CarrotPlanner, `1` openpilot Autospeed, `2` 순수 비전 E2E (실험)
 - **메뉴:** 주행 제어 \> 크루즈·차간 \> 차간거리
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END DrivingPlannerMode -->
