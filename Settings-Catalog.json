@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "b995cc31886a38e075d1ec36dcc84520d832fb06",
-  "contentHash": "c51a982c121383632915067f573c4f8c66b8e51812cab9ae4ae23f0535231f11",
-  "generatedAt": "2026-11-27T04:39:58Z",
+  "catalogCommit": "4d37a7d4d62c5831099bd244caf9986fb76ff31a",
+  "contentHash": "da63cacfba78a468f12d7588d4260820daaebb3bebaf5b5f86e5ca99ebcae01a",
+  "generatedAt": "2026-11-27T14:21:58Z",
   "locales": [
     "ko",
     "en",
@@ -376,6 +376,10 @@
     "EN-Low-speed-demand-follow-and-response-records.md": {
       "bytes": 4826,
       "hash": "45645352a52dc82d507e89b94b350f3c732f0cde99aef1c5757ab54f08a0f36f"
+    },
+    "EN-Low-speed-radar-guard.md": {
+      "bytes": 1388,
+      "hash": "f845a761a95f029a11b6710b92df3532b3e28dcbb047e252aca445fe77506919"
     },
     "EN-Low-speed-signaled-turns.md": {
       "bytes": 1231,
@@ -1109,6 +1113,10 @@
       "bytes": 1903,
       "hash": "98010b69e61dd9d2fbc9f2f47b201082a5939619975f340c58247746f20f193a"
     },
+    "KO-저속-근접-레이더-보조.md": {
+      "bytes": 1400,
+      "hash": "23380ffffbda759075c8d1b261ce4be28a344695a6dcf5866f55048f1fdc3db5"
+    },
     "KO-저속-방향지시등-회전.md": {
       "bytes": 1246,
       "hash": "49ade38502d4501fab686986808c79ed95fed0a93696ddfcd0971589bae5e681"
@@ -1306,8 +1314,8 @@
       "hash": "cf252cd5e267e23e89b3ed9a3beb8339cca6e3f5708b9d9e9da208a15c8d423f"
     },
     "Settings-Catalog.md": {
-      "bytes": 106958,
-      "hash": "3e1dfb7917098844470d88deb65861f00be356ae97b06a29031e942fc3c35128"
+      "bytes": 107621,
+      "hash": "45f9d8923425627540a814f4171b738652b103751be841f335068f38216a83bc"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 2106,
@@ -1468,6 +1476,10 @@
     "ZH-TW-低速方向燈轉彎.md": {
       "bytes": 1223,
       "hash": "d84c247fac7bef146e75aa2bc7903bf56b0d61bdfc09b4eafcca81a3ccc1667e"
+    },
+    "ZH-TW-低速近距雷達輔助.md": {
+      "bytes": 1368,
+      "hash": "0361fb2c33dbd2ac5d9eed9d521d07ad2d0bb035aa6e152db0987d7a62618e70"
     },
     "ZH-TW-低速需求跟隨與反應記錄.md": {
       "bytes": 4682,
@@ -2049,6 +2061,10 @@
       "bytes": 1211,
       "hash": "7ae9dfbb5db587e0e74b97b1e7cafa0034d32614ee6bad7fab2db4633eac59c3"
     },
+    "ZH-低速近距雷达辅助.md": {
+      "bytes": 1310,
+      "hash": "600ff78b566d8bde3f5db4f83915b205d6bcc2e307e9e89ac58d004353511a3e"
+    },
     "ZH-低速需求跟随与反应记录.md": {
       "bytes": 4671,
       "hash": "a143062de7b1a34c7341e8ef9d20321f34e54d4c12fce6d5e5cd11d00876441c"
@@ -2608,7 +2624,7 @@
   },
   "review": {
     "current": 26,
-    "needs_review": 136
+    "needs_review": 137
   },
   "schemaVersion": 1,
   "settings": {
@@ -5556,6 +5572,37 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "9c4b44838ae0dcff4397e38c706817d14778d81d616a5617a32fbc5b2d88e8ff"
+    },
+    "LowSpeedRadarGuard": {
+      "group": "STEER_FEEL",
+      "locales": {
+        "en": {
+          "anchor": "LowSpeedRadarGuard",
+          "factsHash": "20f0cd195d38b70e1bebecdc380dd0450e2bd69b49ffe718a3990ee25e272164",
+          "page": "EN-Low-speed-radar-guard.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "LowSpeedRadarGuard",
+          "factsHash": "ce709578268a9bcccd3ac5cc176a64afb8de07d75c8390561b151ad922293665",
+          "page": "KO-저속-근접-레이더-보조.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "LowSpeedRadarGuard",
+          "factsHash": "4233324b0966f0a82e9652be767ce96e1f03b1c379d93046d195b81c472bb659",
+          "page": "ZH-低速近距雷达辅助.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh-tw": {
+          "anchor": "LowSpeedRadarGuard",
+          "factsHash": "ba33e5f02f52899378fa55742cc19a01d200cf20b6b9ad994bb3f4f76577a055",
+          "page": "ZH-TW-低速近距雷達輔助.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "2daf7c8d9946d5aba8152c1a68abb9c8ea0a70692d3a23d8a390eb3222389f13"
     },
     "LowSpeedSteerReserve": {
       "group": "STEER_TORQUE_LIMIT",
