@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "c19724e155410575bd54e9203d30e24b8add3fba",
-  "contentHash": "e4cbc99bc5a98762aa7b097e2b90aac600833f04a447ad57110cfa0e7801fd4f",
-  "generatedAt": "2026-11-25T17:34:48Z",
+  "catalogCommit": "da6cf17f94dc9d00b1313f97875ff935e8189ad3",
+  "contentHash": "e16bd444529aa55facc4d36642d1e1c05784b7d740da57a516999d7fd048b2e4",
+  "generatedAt": "2026-11-27T02:22:26Z",
   "locales": [
     "ko",
     "en",
@@ -196,6 +196,10 @@
     "EN-Driving-Screen-Layout(C4).md": {
       "bytes": 2711,
       "hash": "726d37796f98ef0198a6cc5353a3eca7c83be8b2403e72c81d24d1a125f2f8d3"
+    },
+    "EN-Dynamic-Experimental-Control-(DEC).md": {
+      "bytes": 1466,
+      "hash": "686ff62d2d2a224293e639798adb54ab02d7f13fc0d51475bd79beaa61a452af"
     },
     "EN-Enable-Carrot-Vision.md": {
       "bytes": 2512,
@@ -889,6 +893,10 @@
       "bytes": 1945,
       "hash": "cb6685d31d62a36d02ce2b69430e67b81750b7abf8859619b3be224775d70685"
     },
+    "KO-동적-실험-모드-(DEC).md": {
+      "bytes": 1531,
+      "hash": "a2f7fbf98df7b0c2ccf435f161ee2f8ed7e06c7f30476db86893ce661822e541"
+    },
     "KO-디바이스정보-표시.md": {
       "bytes": 1701,
       "hash": "43de7541ca8c8b3fc7dcbe046185e5771a8b6179c4a222c481c6f11df0cf726a"
@@ -1290,8 +1298,8 @@
       "hash": "cf252cd5e267e23e89b3ed9a3beb8339cca6e3f5708b9d9e9da208a15c8d423f"
     },
     "Settings-Catalog.md": {
-      "bytes": 105620,
-      "hash": "9c3a99b638b485d57337d4a47e001b546e212eeb2a5983acc07f76aff0658c88"
+      "bytes": 106359,
+      "hash": "4ee0fe047cc27adbdfaa702028818d5116fd867d7c5274ed1df8022501085a6a"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 2106,
@@ -1484,6 +1492,10 @@
     "ZH-TW-全時橫向控制.md": {
       "bytes": 3231,
       "hash": "ddbdc5060df1b2524089a37ce1241dcd9209ac7f539ccb74844bc4eca3408b58"
+    },
+    "ZH-TW-動態實驗模式控制(DEC).md": {
+      "bytes": 1446,
+      "hash": "e29473c5c613d3d9fa5e730ec4157a4f2f84f20e77360d5c82383f9f69a22695"
     },
     "ZH-TW-取消後允許軟駐車(0).md": {
       "bytes": 1242,
@@ -2045,6 +2057,10 @@
       "bytes": 1270,
       "hash": "281c5ab3c2285a01489fe261ccc3806ecb5c18ea5b2a1af99ed6f1b0ac750f41"
     },
+    "ZH-动态实验模式控制(DEC).md": {
+      "bytes": 1443,
+      "hash": "c7581810882553fca61bf04df12fa41e1358611d6dd2789b57c73f7f6750c82a"
+    },
     "ZH-单触变道请求等待-5-次闪烁.md": {
       "bytes": 1516,
       "hash": "851c68a7576d4d21a00fd748e494a722b9b92d11f92adb9f56a4a76534a5e75d"
@@ -2576,7 +2592,7 @@
   },
   "review": {
     "current": 26,
-    "needs_review": 134
+    "needs_review": 135
   },
   "schemaVersion": 1,
   "settings": {
@@ -4501,6 +4517,37 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "41de43ecd7b558bf3408066b776219f5a1367f4ed91a5aae8a31995a4f0b821a"
+    },
+    "DynamicExperimentalControl": {
+      "group": "DAILY_DRIVING",
+      "locales": {
+        "en": {
+          "anchor": "DynamicExperimentalControl",
+          "factsHash": "ce542b8cc097167113af480aab1cb1382a6e96bdcd7e9baf471e7d83c5c9bf35",
+          "page": "EN-Dynamic-Experimental-Control-(DEC).md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "DynamicExperimentalControl",
+          "factsHash": "782337a54519004d16ed04b564f1e68f7fb77a0b01ac45fcfec00fe03e3ebf51",
+          "page": "KO-동적-실험-모드-(DEC).md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "DynamicExperimentalControl",
+          "factsHash": "3ba642a647ee45f1e9a2d617fca928e4dfc801ddfcf25bbcec61255761ba0a3f",
+          "page": "ZH-动态实验模式控制(DEC).md",
+          "reviewStatus": "needs_review"
+        },
+        "zh-tw": {
+          "anchor": "DynamicExperimentalControl",
+          "factsHash": "58afbd2185e72aa4dbfaa37e44509bc368af3379e065904e623d932a69e51636",
+          "page": "ZH-TW-動態實驗模式控制(DEC).md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "812cd842d2e82c6f1efab61b169f7a27f6ca8a20c4399a0143bf5fb7f7405fcd"
     },
     "EnableCornerRadar": {
       "group": "VEH_RADAR",
