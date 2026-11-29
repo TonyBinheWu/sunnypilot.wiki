@@ -13,10 +13,10 @@
 
 `HyundaiShowStockSigns`
 
-在支援的 CCNC 儀表輸出上顯示原車辨識結果。辨識功能須先在原車設定開啟。
+在支援的 ccNC 儀表顯示原廠交通標誌與速限。2024–25 無 HDA II 的 Sorento 公制儀表可用目前導航的道路速限補上空白。
 
 <!-- CARROT:AUTO:BEGIN HyundaiShowStockSigns -->
-<!-- CARROT:AUTO:SOURCE facts="020f7eda128a8b146a688a42e43a1d30beb61113ca3c840b6056061efea861bf" semantic="3d891ac0dd4a6084f8ccf0524b759d943cecf9ed91b1eb643c17bd0495218d1a" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="62d539435d68c68db09427ee675bc1040332af76e646e51e3ed2838bffe77a1f" semantic="8836bad5993f2073e25c31e2cfa419913dcdacf53d98da168be949daf11064c3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **型別:** 開關
 - **預設值:** `1`

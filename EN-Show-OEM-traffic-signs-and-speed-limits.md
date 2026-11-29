@@ -13,10 +13,10 @@
 
 `HyundaiShowStockSigns`
 
-Show fresh OEM sign and speed limit results on supported CCNC cluster output. Enable recognition in the original vehicle settings.
+Show OEM signs and speed limits on supported ccNC clusters. On the metric Sorento 2024–25 without HDA II, the current navigation provider can fill an empty road speed limit.
 
 <!-- CARROT:AUTO:BEGIN HyundaiShowStockSigns -->
-<!-- CARROT:AUTO:SOURCE facts="bc7b194a533dad00c70e053ef5d8e901f30ba69d44bb2fe5dcf38632c424aa8b" semantic="3d891ac0dd4a6084f8ccf0524b759d943cecf9ed91b1eb643c17bd0495218d1a" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="dac684078a469120b5a1295898cc34fd65f215dd76d2b6c869370d4ad1d98bd0" semantic="8836bad5993f2073e25c31e2cfa419913dcdacf53d98da168be949daf11064c3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Toggle
 - **Default:** `1`

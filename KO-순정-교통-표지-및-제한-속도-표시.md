@@ -13,10 +13,10 @@
 
 `HyundaiShowStockSigns`
 
-지원되는 CCNC 계기판에 순정 ISLA 인식 결과를 표시합니다.
+지원되는 ccNC 계기판에 순정 교통 표지와 제한 속도를 표시합니다. 쏘렌토 2024–25 무 HDA II의 미터법 계기판은 순정 속도 표시가 비어 있으면 현재 내비게이션의 도로 제한 속도를 표시할 수 있습니다.
 
 <!-- CARROT:AUTO:BEGIN HyundaiShowStockSigns -->
-<!-- CARROT:AUTO:SOURCE facts="1a41b3574cd7d9cae84007cae40c2e17ee4422e8021ef381b4434f8c714ffc50" semantic="3d891ac0dd4a6084f8ccf0524b759d943cecf9ed91b1eb643c17bd0495218d1a" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="ef283c25a88771cefaac3e3e7c51edb5da174237d8a8b184d0f577d83b76d2e0" semantic="8836bad5993f2073e25c31e2cfa419913dcdacf53d98da168be949daf11064c3" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 토글
 - **기본값:** `1`
