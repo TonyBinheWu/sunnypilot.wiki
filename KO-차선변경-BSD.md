@@ -13,10 +13,10 @@
 
 `LaneChangeBsd`
 
-0: BSD검출(조향토크허용) 1: 조향토크불허 -1: BSD사용안함
+진입할 쪽에 현재 BSD 경고가 있으면 모든 값에서 차로 변경을 기다립니다. 지원되는 코너 레이더를 켠 경우 해당 쪽이 비었다는 최신 확인도 필요합니다. 경고가 꺼진 뒤 -1은 추가 대기 생략, 0은 같은 방향 조향토크로 대기 중 재시도, 1은 대기 해제 후 재시도입니다.
 
 <!-- CARROT:AUTO:BEGIN LaneChangeBsd -->
-<!-- CARROT:AUTO:SOURCE facts="8efcf399132ae8f8c8fdde603d643f88bfc018c67b9cadbae7d40c3f4bcfbdf8" semantic="04954a5af52833d5de668494cc66d168955efdddb321270af7866ff7bd295569" review="current" -->
+<!-- CARROT:AUTO:SOURCE facts="4c0848b2460a5f2f71124d0f6f9117e2ba909bafa5e97711a4110747e89b84cb" semantic="20ce0fd44bb2044379d5384c8fd2309462fcf5e44a8ed1acd15c363e66e37a02" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **종류:** 구간 선택
 - **기본값:** `0`
