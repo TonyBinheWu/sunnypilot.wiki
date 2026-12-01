@@ -13,10 +13,10 @@
 
 `LowSpeedSteerReserve`
 
-仅 Hyundai/Kia CAN-FD 力矩控制。持续需求 0.30 秒后，≤30 km/h 按需提供最高 409，指令增加/减少速率依需求最高 4/4（每 10 毫秒）。30–40 渐退；≥40 使用车型默认比例与 2/3。保留手动值与学习参数；记录不会提高上限。需更新 Panda 韧体并重启，尚待实车验证。 支援的 EV6／Ioniq 5／Carnival／Sorento 也可由 HkgPhase1Assist 启用此低速路径；两个开关都关闭后才恢复已存手动限制。 2024 年式 Sorento 在此模式下以原厂速率增加转向扭矩。 使用 ADAS ECU 的 EV6 HDA2 扭矩转向在开启任一功能时仍采用专用两段上限和受限增减速率，可记录转向响应。
+仅 Hyundai/Kia CAN-FD 力矩控制。持续需求 0.30 秒后，≤30 km/h 按需提供最高 409，指令增加/减少速率依需求最高 4/4（每 10 毫秒）。30–40 渐退；≥40 使用车型默认比例与 2/3。保留手动值与学习参数；记录不会提高上限。需更新 Panda 韧体并重启，尚待实车验证。 支援的 EV6／Ioniq 5／Carnival／Sorento 也可由 HkgPhase1Assist 启用此低速路径；两个开关都关闭后才恢复已存手动限制。 2024 年式 Sorento 与采用摄像头 SCC 配置的扭矩转向 EV6 HDA2，在此模式下每 10 毫秒最多增加 2 个 CAN 扭矩单位。 使用 ADAS ECU 的 EV6 HDA2 扭矩转向在开启任一功能时仍采用专用两段上限和受限增减速率，可记录转向响应。
 
 <!-- CARROT:AUTO:BEGIN LowSpeedSteerReserve -->
-<!-- CARROT:AUTO:SOURCE facts="ec44b8c5a21ed340f4209886b4ffeeaed2ab7a4b94972029d6fd16c9adbeb3b0" semantic="590d03646724ca00ba438170b3d640523f2302c26f3eed63a702beb88e0b8aaa" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="a1603767f9ad41bd7d11d5a71dbe4d89b8a2941a8243894ac1e297ac45921bd5" semantic="f991e46cbe77bbbcd10f726b22bece83eca69db99c67fad5e5145a2560df04a0" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **类型:** 开关
 - **默认值:** `0`

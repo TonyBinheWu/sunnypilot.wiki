@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "95bb770177ad13fd98828a1fdc2c905470762387",
-  "contentHash": "c280649a2d2a9b1294af01c718c756040bd2ef6bc7d0cec906dd4dbb86a202db",
-  "generatedAt": "2026-11-29T16:09:53Z",
+  "catalogCommit": "e9ee8e7b7af3b13557782ab62c6f4e39a1947952",
+  "contentHash": "13d7a4f776d5c225b0d73f7396304bd23e3fd6465df7daa4e08df325dd047129",
+  "generatedAt": "2026-12-01T04:23:00Z",
   "locales": [
     "ko",
     "en",
@@ -374,8 +374,8 @@
       "hash": "0494fbd26c7d8eeffabdd35528ee11d4872e75d407263330176aacf11ed5c778"
     },
     "EN-Low-speed-demand-follow-and-response-records.md": {
-      "bytes": 4826,
-      "hash": "45645352a52dc82d507e89b94b350f3c732f0cde99aef1c5757ab54f08a0f36f"
+      "bytes": 4886,
+      "hash": "c3e59224eb7fef70ecb1426678593934cdd40cf7c1290903ac8a566f42ca5637"
     },
     "EN-Low-speed-radar-guard.md": {
       "bytes": 1388,
@@ -1122,8 +1122,8 @@
       "hash": "49ade38502d4501fab686986808c79ed95fed0a93696ddfcd0971589bae5e681"
     },
     "KO-저속-요구-추종·응답-기록.md": {
-      "bytes": 5301,
-      "hash": "2997113909c66ff42e22ae8347fc896c5108492902019005234404f33d5a7f79"
+      "bytes": 5369,
+      "hash": "d0d3889c39596389c255331371ba0198b4bc822ec0f9bb2f786299bc99b7fe3d"
     },
     "KO-저속조향제한해제.md": {
       "bytes": 2188,
@@ -1482,8 +1482,8 @@
       "hash": "0361fb2c33dbd2ac5d9eed9d521d07ad2d0bb035aa6e152db0987d7a62618e70"
     },
     "ZH-TW-低速需求跟隨與反應記錄.md": {
-      "bytes": 4682,
-      "hash": "d208a057e43172248afc29fb10f3e2e6a0442ef7cb21657383e8c4e2b2e4f084"
+      "bytes": 4753,
+      "hash": "482ca2b39c9d8152880402fc7b9622d3565b4e55deb33fb28e2e1055559a1643"
     },
     "ZH-TW-使用-HDP-(CCNC).md": {
       "bytes": 1730,
@@ -2066,8 +2066,8 @@
       "hash": "600ff78b566d8bde3f5db4f83915b205d6bcc2e307e9e89ac58d004353511a3e"
     },
     "ZH-低速需求跟随与反应记录.md": {
-      "bytes": 4671,
-      "hash": "a143062de7b1a34c7341e8ef9d20321f34e54d4c12fce6d5e5cd11d00876441c"
+      "bytes": 4742,
+      "hash": "7df7b7986b742b7e5e8b8ab5d284de0aa501846db4939663fe7c0ca14425fa38"
     },
     "ZH-使用-HDP-(CCNC).md": {
       "bytes": 1054,
@@ -5609,31 +5609,31 @@
       "locales": {
         "en": {
           "anchor": "LowSpeedSteerReserve",
-          "factsHash": "ebec46f65d04f5f9704753894b03d6085f1f6c6cbed74a59801a91e58765c8d0",
+          "factsHash": "d77aaba8209919190c7d0b74728265e41eda20a290447c0d8c0ab0cf5e2dee6e",
           "page": "EN-Low-speed-demand-follow-and-response-records.md",
           "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "LowSpeedSteerReserve",
-          "factsHash": "16a3acc24c78f527956d5064d7bece2828196cdc1c3e7b752f710fc9b4071c02",
+          "factsHash": "2ef8c10ff086bc41395c26d9fa9a1c556b2ded23bba99f9e9ee37d05dd4d19f2",
           "page": "KO-저속-요구-추종·응답-기록.md",
           "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "LowSpeedSteerReserve",
-          "factsHash": "ec44b8c5a21ed340f4209886b4ffeeaed2ab7a4b94972029d6fd16c9adbeb3b0",
+          "factsHash": "a1603767f9ad41bd7d11d5a71dbe4d89b8a2941a8243894ac1e297ac45921bd5",
           "page": "ZH-低速需求跟随与反应记录.md",
           "reviewStatus": "needs_review"
         },
         "zh-tw": {
           "anchor": "LowSpeedSteerReserve",
-          "factsHash": "ca838a189cf91ecc84de68a0dd43cb66e4a28eb59c7b6af2ce43f5e2cc61eea9",
+          "factsHash": "654ca4914c00f9dfedbfa3c00362234fa142de278819b249f73563094dedbd5d",
           "page": "ZH-TW-低速需求跟隨與反應記錄.md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "590d03646724ca00ba438170b3d640523f2302c26f3eed63a702beb88e0b8aaa"
+      "semanticHash": "f991e46cbe77bbbcd10f726b22bece83eca69db99c67fad5e5145a2560df04a0"
     },
     "ManualLaneChangeIndicator": {
       "group": "STEER_LANECHANGE",
