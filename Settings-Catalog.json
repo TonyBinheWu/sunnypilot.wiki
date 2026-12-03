@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "09d89ca44cf33a25214a55954ca4a2eb40041a3b",
-  "contentHash": "502056e894e2720cf85b7f6918081a54aff4a043bf8de42a06bf053d60414511",
-  "generatedAt": "2026-12-02T05:45:24Z",
+  "catalogCommit": "4217f70f59740605e6578ca0204493d4114f05ad",
+  "contentHash": "174057a57a36a10ce9febd4d1fa667c1659e8e8198eb40c18b193bdd28bfd317",
+  "generatedAt": "2026-12-03T08:04:41Z",
   "locales": [
     "ko",
     "en",
@@ -168,6 +168,10 @@
     "EN-Cruise-Speed5(130).md": {
       "bytes": 1870,
       "hash": "2f16743de1974f0d2935d51ac0f3426456367a91b38ad776ac1eb106a99d528e"
+    },
+    "EN-Cruise-long-press-speed-step.md": {
+      "bytes": 1799,
+      "hash": "a47fac1db9c6e1b7cb0e098bc87427c7598283536d55b67aeee3b5c141a9fbe9"
     },
     "EN-Cruise-only.md": {
       "bytes": 1204,
@@ -1197,6 +1201,10 @@
       "bytes": 2283,
       "hash": "e57894e8fbd08f45af962729d0f67b60ffacbffadc3e1bbc761d96bea653bd01"
     },
+    "KO-크루즈-길게-누르기-속도-단위.md": {
+      "bytes": 1995,
+      "hash": "d87487db1070ae51d093167c2ba7e28a0481ce439af97bc22de367e98d7e9c62"
+    },
     "KO-크루즈ON거리(0cm).md": {
       "bytes": 1846,
       "hash": "64b6ff96caf847f17d309f7881a26a1e0829155358fbe0bd4aaf4f1731368f7f"
@@ -1314,8 +1322,8 @@
       "hash": "cf252cd5e267e23e89b3ed9a3beb8339cca6e3f5708b9d9e9da208a15c8d423f"
     },
     "Settings-Catalog.md": {
-      "bytes": 107621,
-      "hash": "45f9d8923425627540a814f4171b738652b103751be841f335068f38216a83bc"
+      "bytes": 108352,
+      "hash": "c8b9e40d2984e76949ff5d2d76eb7b091abedcb63179a2d437bdbdace8779db5"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 2106,
@@ -1656,6 +1664,10 @@
     "ZH-TW-巡航速度規劃器.md": {
       "bytes": 1552,
       "hash": "9679c08d67125007a32c44abd8f6decf179c9fbd1bc416a893469411d12fd83b"
+    },
+    "ZH-TW-巡航長撥調速步幅.md": {
+      "bytes": 1802,
+      "hash": "89c4ec1d69192577d5798195d6b4b2e796412a73244d3ffb00f457d812656ba8"
     },
     "ZH-TW-巡航開啟距離(0cm).md": {
       "bytes": 1649,
@@ -2261,6 +2273,10 @@
       "bytes": 1543,
       "hash": "d1ea9776860e7e2a21cff2eeb6a4c16ca91f69c6241e54075e0a4fe58d9cfa91"
     },
+    "ZH-巡航长按调速步幅.md": {
+      "bytes": 1799,
+      "hash": "10aa5489f531e43812e9ccada10c51d16837b3e642e9a68faeb57a0fdfc9882b"
+    },
     "ZH-开启热点-(0).md": {
       "bytes": 2240,
       "hash": "1412798ebe9d6e40cfbb954c61e59d1c8e799a81fda62c9a003f2a836f6ab72e"
@@ -2623,7 +2639,7 @@
     }
   },
   "review": {
-    "current": 26,
+    "current": 27,
     "needs_review": 137
   },
   "schemaVersion": 1,
@@ -4053,6 +4069,37 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "0c44a52dc53d02fb2b5c312b7ff88bdfab957c811fecd2c138ecd67868f032bb"
+    },
+    "CruiseResLongPressStep": {
+      "group": "BUTTON_UNIT",
+      "locales": {
+        "en": {
+          "anchor": "CruiseResLongPressStep",
+          "factsHash": "3b5ea301406ffc6a0b8abc4da82a8a5f67c320b2a4aa0dc769d7b1ec51e4e073",
+          "page": "EN-Cruise-long-press-speed-step.md",
+          "reviewStatus": "current"
+        },
+        "ko": {
+          "anchor": "CruiseResLongPressStep",
+          "factsHash": "a7739bdfebe6fa0aeabc8d1ad673ae80ccca15653dae5692fe21dfcf75302e89",
+          "page": "KO-크루즈-길게-누르기-속도-단위.md",
+          "reviewStatus": "current"
+        },
+        "zh": {
+          "anchor": "CruiseResLongPressStep",
+          "factsHash": "9060b2bfcde825dda3b02d98b30760b86ad0a4ea52af3855746c3cfe1e2c0ab5",
+          "page": "ZH-巡航长按调速步幅.md",
+          "reviewStatus": "current"
+        },
+        "zh-tw": {
+          "anchor": "CruiseResLongPressStep",
+          "factsHash": "84fd48140897d000349eacd8f714e000888ca8a81dcb2ee94b859fa3e9118e2d",
+          "page": "ZH-TW-巡航長撥調速步幅.md",
+          "reviewStatus": "current"
+        }
+      },
+      "reviewStatus": "current",
+      "semanticHash": "43dccf451ea6b3e3fbc431885ff77f711c7c189380a552737261098a4fc1e925"
     },
     "CruiseSpeed1": {
       "group": "BASIC_SPEEDTABLE",
