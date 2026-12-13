@@ -16,13 +16,13 @@
 Applies at startup. Use automatic detection or select the installed harness.
 
 <!-- CARROT:AUTO:BEGIN CanfdHDA2 -->
-<!-- CARROT:AUTO:SOURCE facts="22a2320b9fd773663ac7a5c59fb0daab7bd17d257a2cc7fb34f353ecea3fe96d" semantic="a4d30a9a469e9c7a3be9b5bb5943a92f33fce83e193ba0e774e932a8a536e295" review="needs_review" -->
+<!-- CARROT:AUTO:SOURCE facts="d10ef5d191daf02a5ce18edc161332dede2a9d9e025b6c3982f0c51202ed8ee5" semantic="2085f4c1dc1180442f86625f3b39cff059bb5f60c1f819977a69ce715c7abe74" review="needs_review" -->
 <!-- CARROT:SECTION:BEGIN OVERVIEW -->
 - **Type:** Select
 - **Default:** Automatic (`2`)
-- **Range:** Camera (HDA1) (`0`) ~ Automatic (`2`)
+- **Range:** ADAS camera (HDA1 & HDA2) (`0`) ~ Automatic (`2`)
 - **Step:** `1`
-- **Options:** `0` Camera (HDA1), `1` ADAS ECU (HDA2), `2` Automatic
+- **Options:** `0` ADAS camera (HDA1 & HDA2), `1` ADAS ECU (HDA2, special cable required), `2` Automatic
 - **Menu:** Vehicle & Hardware \> CANFD·HDA
 <!-- CARROT:SECTION:END OVERVIEW -->
 <!-- CARROT:AUTO:END CanfdHDA2 -->
