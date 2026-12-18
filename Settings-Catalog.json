@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "b54f9752f163602f51cc3ed8e09a8c5eb1459e4f",
-  "contentHash": "e1a749d7bfe67a282fbc21e68a4e33991bcc5aabf1f6193c3b5dad8867c02927",
-  "generatedAt": "2026-12-17T17:07:06Z",
+  "catalogCommit": "05548906c8965d0570efa9b8d3f02fb3948cbce6",
+  "contentHash": "ce7425e49d78ea5527d7264ffd04f8f355b0070b4a374431d451b99920614ecd",
+  "generatedAt": "2026-12-18T04:55:10Z",
   "locales": [
     "ko",
     "en",
@@ -308,6 +308,10 @@
     "EN-Kia-low-speed-turn-response.md": {
       "bytes": 1401,
       "hash": "32b78dd37bd50fde64611695d4472bfed8781ce104695435ab150554855292c7"
+    },
+    "EN-Kia-taco2-steering-torque-(experimental).md": {
+      "bytes": 1434,
+      "hash": "ba64d26f52866c1e87224b36e6df18209bc455d2f46d11d44884cb4a52070713"
     },
     "EN-LATMPC.AccelCost(120).md": {
       "bytes": 2169,
@@ -913,6 +917,10 @@
       "bytes": 1430,
       "hash": "5a7c70016a6b6b0f51fc63244b8db21004f9be54c9f8c810a4165fa2f843721c"
     },
+    "KO-기아-taco2-조향-토크-(실험).md": {
+      "bytes": 1494,
+      "hash": "f95dc957c4cadd177b9c079bb1a714e3ac9aba635a77e3f1a3a9723df14d81b2"
+    },
     "KO-기아-계기판에-주변-물체-표시.md": {
       "bytes": 1814,
       "hash": "b2a18d145c545f4e197b0300c68011b3d328285d8779112d79a4328a9fc8110b"
@@ -1362,8 +1370,8 @@
       "hash": "cf252cd5e267e23e89b3ed9a3beb8339cca6e3f5708b9d9e9da208a15c8d423f"
     },
     "Settings-Catalog.md": {
-      "bytes": 111923,
-      "hash": "2be2fc7a6a92eb4c31726b7599c3ba746145b72a8e2e73a91150a52902939116"
+      "bytes": 112654,
+      "hash": "d029f7bee1ad6847b0987ec7783ad08be7f550c7fcf15375a7aadd10d2dae7e1"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 2106,
@@ -1492,6 +1500,10 @@
     "ZH-TW-External-HUD-Panel-Layout(0).md": {
       "bytes": 1509,
       "hash": "0dc53b2c849a21bffe6f03989bd147390590e864d39a3253cc056700b8fe251f"
+    },
+    "ZH-TW-Kia-taco2-轉向扭力(實驗).md": {
+      "bytes": 1405,
+      "hash": "36ed044c0869b42bbef1ba751735e6b057310f62731e18ed07ee7b49aac91da3"
     },
     "ZH-TW-Kia-低速入彎跟隨.md": {
       "bytes": 1397,
@@ -2609,6 +2621,10 @@
       "bytes": 1190,
       "hash": "7397f2459c04d83fd3a76b1b900928db239dd71938ded4ba1456c283cf3fe082"
     },
+    "ZH-起亚-taco2-转向扭矩(实验).md": {
+      "bytes": 1403,
+      "hash": "06f7b87b7da6262ae090633b8c5fad4defda4403516a27c8ddff2c48eeec92c7"
+    },
     "ZH-起亚低速入弯跟随.md": {
       "bytes": 1400,
       "hash": "312d0eeb35ed99ac6332ad5e4fb1c2c2c206bc92e933ca7058f1ab641e277d04"
@@ -2720,7 +2736,7 @@
   },
   "review": {
     "current": 28,
-    "needs_review": 141
+    "needs_review": 142
   },
   "schemaVersion": 1,
   "settings": {
@@ -5172,6 +5188,37 @@
       },
       "reviewStatus": "current",
       "semanticHash": "b11b2d7a9e4b1d1a8c8cc226ade4763a22651b1e2e2e760c14c067f985d4f22c"
+    },
+    "KiaTaco2Torque": {
+      "group": "STEER_TORQUE_LIMIT",
+      "locales": {
+        "en": {
+          "anchor": "KiaTaco2Torque",
+          "factsHash": "b9ed16fd25d9bc3fa8e7338c9c82b6bc7e101937005b9c586a6c03e694961464",
+          "page": "EN-Kia-taco2-steering-torque-(experimental).md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "KiaTaco2Torque",
+          "factsHash": "52caafacd544dcaac6a14e097218839b12d398019b904b5c3160b765f23ef55a",
+          "page": "KO-기아-taco2-조향-토크-(실험).md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "KiaTaco2Torque",
+          "factsHash": "efb0fc4f6758a0cbeb737018c2042b4fc86d76a5b51cb931f58c531d83d56660",
+          "page": "ZH-起亚-taco2-转向扭矩(实验).md",
+          "reviewStatus": "needs_review"
+        },
+        "zh-tw": {
+          "anchor": "KiaTaco2Torque",
+          "factsHash": "b01389fe01fe0e07760a46782c0d52e4c5da22989845ad8c2ddd29156f5c6551",
+          "page": "ZH-TW-Kia-taco2-轉向扭力(實驗).md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "2f001544ca3343139cecc02c92ffcac816107c8dd3ea4b8d3729eed3fbab76bf"
     },
     "KiaTurnInAssist": {
       "group": "STEER_FEEL",
