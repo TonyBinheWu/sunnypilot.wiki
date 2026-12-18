@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "05548906c8965d0570efa9b8d3f02fb3948cbce6",
-  "contentHash": "ce7425e49d78ea5527d7264ffd04f8f355b0070b4a374431d451b99920614ecd",
-  "generatedAt": "2026-12-18T04:55:10Z",
+  "catalogCommit": "29bd93736e615c14e4852d2ab6fdc1c0a72c5787",
+  "contentHash": "8ae58d98a1d4dae5aed499f97c3b98791750e5523dbbefa7d3f5a10c8759132c",
+  "generatedAt": "2026-12-18T13:44:57Z",
   "locales": [
     "ko",
     "en",
@@ -573,6 +573,10 @@
       "bytes": 1715,
       "hash": "cdafcc804a164a2226724c28573cf71721fad1700248075c98f999429057bb2d"
     },
+    "EN-Sorento-HUD-three-lane-view-in-standby-(experimental).md": {
+      "bytes": 1420,
+      "hash": "52e5c403abdf2a9b0027d3b29b1657186bec3ec646235ab1502e3d8c264a06fa"
+    },
     "EN-Sound-Language.md": {
       "bytes": 1595,
       "hash": "442bdd2a49294e44c6d008b3b108bb83d0ed7b5453506e3235993fc6d7967e4e"
@@ -1061,6 +1065,10 @@
       "bytes": 1668,
       "hash": "c272aa56dc0f1de37b33d14b9c9f0f62bf32dc52f1f056b2637d7a9b1f4f0778"
     },
+    "KO-쏘렌토-HUD-3차로-상시-표시-(실험).md": {
+      "bytes": 1471,
+      "hash": "c357c103e576e56e08f77f88981aae9df5cfa8e8561917a4e358441afe7c7f61"
+    },
     "KO-안전벨트감지안함.md": {
       "bytes": 2033,
       "hash": "7b81ea8da72ad45367df99a533cfe0f83604877300485e614d4e10fbaf87408b"
@@ -1370,8 +1378,8 @@
       "hash": "cf252cd5e267e23e89b3ed9a3beb8339cca6e3f5708b9d9e9da208a15c8d423f"
     },
     "Settings-Catalog.md": {
-      "bytes": 112654,
-      "hash": "d029f7bee1ad6847b0987ec7783ad08be7f550c7fcf15375a7aadd10d2dae7e1"
+      "bytes": 113529,
+      "hash": "11417daf2f1c36d945098d6463c8c416f1a5b305f9e09125f6bd11e4e4e840e4"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 2106,
@@ -1452,6 +1460,10 @@
     "ZH-Parked-SPAS-indicator-test.md": {
       "bytes": 2253,
       "hash": "a87319f51509ed49617475a189d1644c0f7c23cc07d52e576453ac4b651e01c8"
+    },
+    "ZH-Sorento-HUD-三车道常驻显示(实验).md": {
+      "bytes": 1403,
+      "hash": "5e4bd23c7ec2f593a9074a0d5e5742c60f1c56d7ce6d1fd8f514f6dc88798ac5"
     },
     "ZH-TW-ATC-自動轉向控制.md": {
       "bytes": 2109,
@@ -1540,6 +1552,10 @@
     "ZH-TW-Parked-SPAS-indicator-test.md": {
       "bytes": 2256,
       "hash": "bfbc7218408bafa968afa9f80bd8caefb67eb9ea3dc11f157dd810dd0672d27f"
+    },
+    "ZH-TW-Sorento-HUD-三車道常駐顯示(實驗).md": {
+      "bytes": 1414,
+      "hash": "0b5440dbc5874e2a2fca8407b64ea7307ddeab63cca8a029762a5a4446fa33d2"
     },
     "ZH-TW-Tesla-自動滾輪調速.md": {
       "bytes": 2818,
@@ -2736,7 +2752,7 @@
   },
   "review": {
     "current": 28,
-    "needs_review": 142
+    "needs_review": 143
   },
   "schemaVersion": 1,
   "settings": {
@@ -7234,6 +7250,37 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "faefc012a681c0434720425d608a2393574213ba2bcc32f6be3bf2d32e939dff"
+    },
+    "SorentoHudThreeLane": {
+      "group": "VEH_HYUNDAI",
+      "locales": {
+        "en": {
+          "anchor": "SorentoHudThreeLane",
+          "factsHash": "6bb14fa26d4bf69e2607f04bf81f4f2a076a06202f4de1676cdd66d743a69503",
+          "page": "EN-Sorento-HUD-three-lane-view-in-standby-(experimental).md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "SorentoHudThreeLane",
+          "factsHash": "290c8030a28ddb0c733ff501c5cc7e0cc82f3be74060914d6406d1ab0cf64c4f",
+          "page": "KO-쏘렌토-HUD-3차로-상시-표시-(실험).md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "SorentoHudThreeLane",
+          "factsHash": "ae34e95f8b025a6dcbdaa9838cffcd98f1d2028d1b3a6bf2402c539f6e60f7cc",
+          "page": "ZH-Sorento-HUD-三车道常驻显示(实验).md",
+          "reviewStatus": "needs_review"
+        },
+        "zh-tw": {
+          "anchor": "SorentoHudThreeLane",
+          "factsHash": "985b905df4f7e24f2eddbc5dbb27601e2afaaf812ca4944048b4ba4419416bfd",
+          "page": "ZH-TW-Sorento-HUD-三車道常駐顯示(實驗).md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "6a95d0e092baa1d581532a3acbccc3c719e23075a0ec16e4cfe4a02d8b851477"
     },
     "SoundLanguageSetting": {
       "group": "SYS_SOUND",

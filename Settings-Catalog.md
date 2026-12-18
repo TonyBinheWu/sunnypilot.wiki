@@ -170,6 +170,7 @@ Generated from `openpilot/selfdrive/carrot_settings.json`.
 
 - [핸들햅틱기능사용(0)](https://github.com/ajouatom/openpilot/wiki/KO-%ED%95%B8%EB%93%A4%ED%96%85%ED%8B%B1%EA%B8%B0%EB%8A%A5%EC%82%AC%EC%9A%A9%280%29) — `HapticFeedbackWhenSpeedCamera`
 - [기아 계기판에 주변 물체 표시](https://github.com/ajouatom/openpilot/wiki/KO-%EA%B8%B0%EC%95%84-%EA%B3%84%EA%B8%B0%ED%8C%90%EC%97%90-%EC%A3%BC%EB%B3%80-%EB%AC%BC%EC%B2%B4-%ED%91%9C%EC%8B%9C) — `KiaClusterSceneObjects`
+- [쏘렌토 HUD 3차로 상시 표시 (실험)](https://github.com/ajouatom/openpilot/wiki/KO-%EC%8F%98%EB%A0%8C%ED%86%A0-HUD-3%EC%B0%A8%EB%A1%9C-%EC%83%81%EC%8B%9C-%ED%91%9C%EC%8B%9C-%28%EC%8B%A4%ED%97%98%29) — `SorentoHudThreeLane`
 - [순정 교통 표지 및 제한 속도 표시](https://github.com/ajouatom/openpilot/wiki/KO-%EC%88%9C%EC%A0%95-%EA%B5%90%ED%86%B5-%ED%91%9C%EC%A7%80-%EB%B0%8F-%EC%A0%9C%ED%95%9C-%EC%86%8D%EB%8F%84-%ED%91%9C%EC%8B%9C) — `HyundaiShowStockSigns`
 - [특수 SCC 배선](https://github.com/ajouatom/openpilot/wiki/KO-%ED%8A%B9%EC%88%98-SCC-%EB%B0%B0%EC%84%A0) — `HyundaiCameraSCC`
 - [HYUNDAI: LDWS ONLY CAR(0)](https://github.com/ajouatom/openpilot/wiki/KO-HYUNDAI-LDWS-ONLY-CAR%280%29) — `IsLdwsCar`
@@ -465,6 +466,7 @@ Per-setting pages generated from the current settings catalog.
 
 - [HapticFeedbackSpeedCamera(0)](https://github.com/ajouatom/openpilot/wiki/EN-HapticFeedbackSpeedCamera%280%29) — `HapticFeedbackWhenSpeedCamera`
 - [Show nearby objects on the Kia cluster](https://github.com/ajouatom/openpilot/wiki/EN-Show-nearby-objects-on-the-Kia-cluster) — `KiaClusterSceneObjects`
+- [Sorento HUD three-lane view in standby (experimental)](https://github.com/ajouatom/openpilot/wiki/EN-Sorento-HUD-three-lane-view-in-standby-%28experimental%29) — `SorentoHudThreeLane`
 - [Show OEM traffic signs and speed limits](https://github.com/ajouatom/openpilot/wiki/EN-Show-OEM-traffic-signs-and-speed-limits) — `HyundaiShowStockSigns`
 - [Special SCC harness](https://github.com/ajouatom/openpilot/wiki/EN-Special-SCC-harness) — `HyundaiCameraSCC`
 - [HYUNDAI: LDWS ONLY CAR(0)](https://github.com/ajouatom/openpilot/wiki/EN-HYUNDAI-LDWS-ONLY-CAR%280%29) — `IsLdwsCar`
@@ -760,6 +762,7 @@ Per-setting pages generated from the current settings catalog.
 
 - [超速照相触感反馈 (0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E8%B6%85%E9%80%9F%E7%85%A7%E7%9B%B8%E8%A7%A6%E6%84%9F%E5%8F%8D%E9%A6%88-%280%29) — `HapticFeedbackWhenSpeedCamera`
 - [在起亚原厂仪表显示周围物体](https://github.com/ajouatom/openpilot/wiki/ZH-%E5%9C%A8%E8%B5%B7%E4%BA%9A%E5%8E%9F%E5%8E%82%E4%BB%AA%E8%A1%A8%E6%98%BE%E7%A4%BA%E5%91%A8%E5%9B%B4%E7%89%A9%E4%BD%93) — `KiaClusterSceneObjects`
+- [Sorento HUD 三车道常驻显示（实验）](https://github.com/ajouatom/openpilot/wiki/ZH-Sorento-HUD-%E4%B8%89%E8%BD%A6%E9%81%93%E5%B8%B8%E9%A9%BB%E6%98%BE%E7%A4%BA%28%E5%AE%9E%E9%AA%8C%29) — `SorentoHudThreeLane`
 - [显示原车交通标志与限速](https://github.com/ajouatom/openpilot/wiki/ZH-%E6%98%BE%E7%A4%BA%E5%8E%9F%E8%BD%A6%E4%BA%A4%E9%80%9A%E6%A0%87%E5%BF%97%E4%B8%8E%E9%99%90%E9%80%9F) — `HyundaiShowStockSigns`
 - [特殊 SCC 线束](https://github.com/ajouatom/openpilot/wiki/ZH-%E7%89%B9%E6%AE%8A-SCC-%E7%BA%BF%E6%9D%9F) — `HyundaiCameraSCC`
 - [现代: 仅配备 LDWS 的车辆 (0)](https://github.com/ajouatom/openpilot/wiki/ZH-%E7%8E%B0%E4%BB%A3-%E4%BB%85%E9%85%8D%E5%A4%87-LDWS-%E7%9A%84%E8%BD%A6%E8%BE%86-%280%29) — `IsLdwsCar`
@@ -1055,6 +1058,7 @@ Per-setting pages generated from the current settings catalog.
 
 - [超速照相觸感反饋 (0)](https://github.com/ajouatom/openpilot/wiki/ZH-TW-%E8%B6%85%E9%80%9F%E7%85%A7%E7%9B%B8%E8%A7%B8%E6%84%9F%E5%8F%8D%E9%A5%8B-%280%29) — `HapticFeedbackWhenSpeedCamera`
 - [在 Kia 原廠儀表顯示周遭物件](https://github.com/ajouatom/openpilot/wiki/ZH-TW-%E5%9C%A8-Kia-%E5%8E%9F%E5%BB%A0%E5%84%80%E8%A1%A8%E9%A1%AF%E7%A4%BA%E5%91%A8%E9%81%AD%E7%89%A9%E4%BB%B6) — `KiaClusterSceneObjects`
+- [Sorento HUD 三車道常駐顯示（實驗）](https://github.com/ajouatom/openpilot/wiki/ZH-TW-Sorento-HUD-%E4%B8%89%E8%BB%8A%E9%81%93%E5%B8%B8%E9%A7%90%E9%A1%AF%E7%A4%BA%28%E5%AF%A6%E9%A9%97%29) — `SorentoHudThreeLane`
 - [顯示原車交通標誌與速限（ISLA）](https://github.com/ajouatom/openpilot/wiki/ZH-TW-%E9%A1%AF%E7%A4%BA%E5%8E%9F%E8%BB%8A%E4%BA%A4%E9%80%9A%E6%A8%99%E8%AA%8C%E8%88%87%E9%80%9F%E9%99%90%28ISLA%29) — `HyundaiShowStockSigns`
 - [特殊 SCC 線束](https://github.com/ajouatom/openpilot/wiki/ZH-TW-%E7%89%B9%E6%AE%8A-SCC-%E7%B7%9A%E6%9D%9F) — `HyundaiCameraSCC`
 - [現代: 僅配備 LDWS 的車輛 (0)](https://github.com/ajouatom/openpilot/wiki/ZH-TW-%E7%8F%BE%E4%BB%A3-%E5%83%85%E9%85%8D%E5%82%99-LDWS-%E7%9A%84%E8%BB%8A%E8%BC%9B-%280%29) — `IsLdwsCar`
