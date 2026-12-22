@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "29bd93736e615c14e4852d2ab6fdc1c0a72c5787",
-  "contentHash": "8ae58d98a1d4dae5aed499f97c3b98791750e5523dbbefa7d3f5a10c8759132c",
-  "generatedAt": "2026-12-18T13:44:57Z",
+  "catalogCommit": "c6a94a40c70464401a8de29e7964faf94c408365",
+  "contentHash": "dd766142297d57463a1bb43a4ca26fa3960290bbfdfd0e4c93a8bdacfaa3f3dc",
+  "generatedAt": "2026-12-22T02:43:36Z",
   "locales": [
     "ko",
     "en",
@@ -218,8 +218,8 @@
       "hash": "deb76ee85fd12c196b0feadad1394e3e3c4277428a43a54ee5c6922d14b86fc3"
     },
     "EN-Enable-Corner-radar(0).md": {
-      "bytes": 2129,
-      "hash": "a387f83849bc2e1e0ebf823f2d02c3f6f4c9169c619f288f35ce85f52c2a9683"
+      "bytes": 2242,
+      "hash": "513af6c04c09239e25684c2a38baa1b00450de3e1a60d14cb55bb37aa69f075b"
     },
     "EN-Enable-Driver-Monitoring-(Exception).md": {
       "bytes": 1700,
@@ -570,8 +570,8 @@
       "hash": "0cfc7d9c5095ba1b84e6f0f4a568259554f8d552056264cbd57884bb8c1a3f2d"
     },
     "EN-Show-nearby-objects-on-the-Kia-cluster.md": {
-      "bytes": 1715,
-      "hash": "cdafcc804a164a2226724c28573cf71721fad1700248075c98f999429057bb2d"
+      "bytes": 1767,
+      "hash": "3c2a2c03a5072571641442babf6180a7e33fec3a4c83b4505d1dfa0042a4b715"
     },
     "EN-Sorento-HUD-three-lane-view-in-standby-(experimental).md": {
       "bytes": 1420,
@@ -926,8 +926,8 @@
       "hash": "f95dc957c4cadd177b9c079bb1a714e3ac9aba635a77e3f1a3a9723df14d81b2"
     },
     "KO-기아-계기판에-주변-물체-표시.md": {
-      "bytes": 1814,
-      "hash": "b2a18d145c545f4e197b0300c68011b3d328285d8779112d79a4328a9fc8110b"
+      "bytes": 1861,
+      "hash": "44ed7c43ad0c67b41913122bb56620f2007b76f57afbbf7b8827f211591d947f"
     },
     "KO-기아-저속-회전-응답.md": {
       "bytes": 1495,
@@ -1254,8 +1254,8 @@
       "hash": "f8fe1fedd68ff4edc742903555d6c56e260b2d3cde46867ac6b50b2674258ac5"
     },
     "KO-코너레이더-사용(0).md": {
-      "bytes": 2283,
-      "hash": "e57894e8fbd08f45af962729d0f67b60ffacbffadc3e1bbc761d96bea653bd01"
+      "bytes": 2386,
+      "hash": "f2a5e8c6c802d90cee15ece48e043799f42c60dc4882b37ea605115cd06c5b02"
     },
     "KO-크루즈-길게-누르기-속도-단위.md": {
       "bytes": 1995,
@@ -1654,8 +1654,8 @@
       "hash": "ef77fad1504b165ba5676bfee5f52a6c896b7cc08ffb776deba4a3790402a62d"
     },
     "ZH-TW-在-Kia-原廠儀表顯示周遭物件.md": {
-      "bytes": 1679,
-      "hash": "b42853ec7e4ba773d5fcd056a1f546b2d30e184224faf7991b5df3364bbbbe0d"
+      "bytes": 1739,
+      "hash": "3b8d8278f532e1f9cad8371e745d61304f18769848e12e0b98e3381f0098cea7"
     },
     "ZH-TW-地圖彎速輔助.md": {
       "bytes": 1222,
@@ -2058,8 +2058,8 @@
       "hash": "c94de9c8d8ba56dca04931c0ce58f449379fe30e2e842f597427d1335a9fcfc4"
     },
     "ZH-TW-開啟角雷達-(0).md": {
-      "bytes": 1995,
-      "hash": "7d4b363467a00998252910c6af9ecd3d600b6f1b45518ad2fefc3b7c62a4d56e"
+      "bytes": 2094,
+      "hash": "9b5eba85300cba8aae7cc01285c4067861273e5817e128c79b967580ad3f7412"
     },
     "ZH-TW-開啟軟體選單.md": {
       "bytes": 1789,
@@ -2250,8 +2250,8 @@
       "hash": "00f0684c4b68e78a9c657552894fcbced80f158eddcfe50cf84adeb6841d1ea4"
     },
     "ZH-在起亚原厂仪表显示周围物体.md": {
-      "bytes": 1692,
-      "hash": "b0ebb46eb37aae091c98e75aeed26c1e218c6390ddb2cbcb02e25001f9ce3425"
+      "bytes": 1746,
+      "hash": "ce9ba4f0ebee735d494b2a9ab65f2f0a0bee9cb556dc6a2cd61b78873969f7b7"
     },
     "ZH-地图弯速辅助.md": {
       "bytes": 1216,
@@ -2386,8 +2386,8 @@
       "hash": "1412798ebe9d6e40cfbb954c61e59d1c8e799a81fda62c9a003f2a836f6ab72e"
     },
     "ZH-开启角雷达-(0).md": {
-      "bytes": 1170,
-      "hash": "2db92e1726967e6dc5bd023877b6343ac9fe918d834a9d5cf867cb8fc6c1fd48"
+      "bytes": 1273,
+      "hash": "2fc212f58ac52d49d774c382a55af6a1ff90a9991301f721235bc838a2a3963b"
     },
     "ZH-开启软件菜单.md": {
       "bytes": 1050,
@@ -2751,8 +2751,8 @@
     }
   },
   "review": {
-    "current": 28,
-    "needs_review": 143
+    "current": 27,
+    "needs_review": 144
   },
   "schemaVersion": 1,
   "settings": {
@@ -4807,31 +4807,31 @@
       "locales": {
         "en": {
           "anchor": "EnableCornerRadar",
-          "factsHash": "11ad710bcf1654461da63ae08a41114801a167ed7047b47714dc127528afea7a",
+          "factsHash": "4a6fead27414f7725301420f0e1b91ccf65718b4a15214fcea301763dd5d7a39",
           "page": "EN-Enable-Corner-radar(0).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "EnableCornerRadar",
-          "factsHash": "6bb2b2249dddeeed0116b111f5781ae72f0e67b55f4afdfae950a73aa92db16a",
+          "factsHash": "fbce52422fab1af5c52e42e958888602d707b0f4024216ed893ab554d9e1d082",
           "page": "KO-코너레이더-사용(0).md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "EnableCornerRadar",
-          "factsHash": "4e0a01f35c9c9604da0eb04f87f4176525f446f3491c66c12d94935f0509c79c",
+          "factsHash": "694518eb40809ecf819f4b56e0b8374a24a5dfb33a5f60d13aadda258b11ea3d",
           "page": "ZH-开启角雷达-(0).md",
           "reviewStatus": "needs_review"
         },
         "zh-tw": {
           "anchor": "EnableCornerRadar",
-          "factsHash": "cdcf3e11de560b6dabaa94b1d3f1511f0a64c7ecad74df97981d6f9ac4076b2c",
+          "factsHash": "1135bd6a7c60a309c667b848ee5d8efb94825d9d9250608cf907a34e694f1672",
           "page": "ZH-TW-開啟角雷達-(0).md",
           "reviewStatus": "needs_review"
         }
       },
       "reviewStatus": "needs_review",
-      "semanticHash": "f3344cc43f62d863ecb64a7db5ee5dc1890061598ea1a111001723780943390c"
+      "semanticHash": "c4c461957c0a073c434bd9542fc050ee7d185f8263be02f94b8068faa033db12"
     },
     "EnableRadarTracks": {
       "group": "VEH_RADAR",
@@ -5179,31 +5179,31 @@
       "locales": {
         "en": {
           "anchor": "KiaClusterSceneObjects",
-          "factsHash": "42a4fe5f5b8b184953d1099b3de67eecbfc90d174f8101a8595900384dba4c4a",
+          "factsHash": "e7cee97d9ca8e69bf3c993b1ccc78d42e0bbc19a77cc49504b1d83885424d2bd",
           "page": "EN-Show-nearby-objects-on-the-Kia-cluster.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "ko": {
           "anchor": "KiaClusterSceneObjects",
-          "factsHash": "06150fa815b292f5bfadc76b6913c55b1803aeb99bc6be691ae6b7491562a16a",
+          "factsHash": "625dcd54540abb4fa1e0f88fe79bb650b07210313ecb98d46e545b8c01ae37f4",
           "page": "KO-기아-계기판에-주변-물체-표시.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh": {
           "anchor": "KiaClusterSceneObjects",
-          "factsHash": "aaa3f69a2272486e0d522021d776966e0bfa7080e2f99ab3ee7f3d3cd97fe260",
+          "factsHash": "cea62eb61666ba50e2c04f3713bd0b9337c5b83009f5ece1be19300ef2f62f04",
           "page": "ZH-在起亚原厂仪表显示周围物体.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         },
         "zh-tw": {
           "anchor": "KiaClusterSceneObjects",
-          "factsHash": "7aba9c1931fa217e0ad680cdfa4450bdcd854b2d4e313ff56c29446d811f07bf",
+          "factsHash": "3364a5720d9fb426f5b67f299ca9cb4224ef9b6be7b76297008b5b4fddab36cf",
           "page": "ZH-TW-在-Kia-原廠儀表顯示周遭物件.md",
-          "reviewStatus": "current"
+          "reviewStatus": "needs_review"
         }
       },
-      "reviewStatus": "current",
-      "semanticHash": "b11b2d7a9e4b1d1a8c8cc226ade4763a22651b1e2e2e760c14c067f985d4f22c"
+      "reviewStatus": "needs_review",
+      "semanticHash": "25d44ec4ea33ec8880b4b418ddb854d0059ab2dbc8cdbe0e5bcbaa57e0f51b22"
     },
     "KiaTaco2Torque": {
       "group": "STEER_TORQUE_LIMIT",
