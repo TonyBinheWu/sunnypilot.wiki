@@ -1,7 +1,7 @@
 {
-  "catalogCommit": "c6a94a40c70464401a8de29e7964faf94c408365",
-  "contentHash": "dd766142297d57463a1bb43a4ca26fa3960290bbfdfd0e4c93a8bdacfaa3f3dc",
-  "generatedAt": "2026-12-22T02:43:36Z",
+  "catalogCommit": "de936ae725df71d30390e1f99e860b0ea3384e44",
+  "contentHash": "852ed6fc6fb29461009664cf5c94a0887b5a103eb8327be28b760f74460a03c7",
+  "generatedAt": "2026-12-23T09:06:37Z",
   "locales": [
     "ko",
     "en",
@@ -212,6 +212,14 @@
     "EN-Dynamic-Experimental-Control-(DEC).md": {
       "bytes": 1466,
       "hash": "686ff62d2d2a224293e639798adb54ab02d7f13fc0d51475bd79beaa61a452af"
+    },
+    "EN-EV6-angle-servo.md": {
+      "bytes": 1543,
+      "hash": "5aade4fa93aa0b6c2e0a8314169c60e09bd013f1bdc5d55210e3d181342c5f74"
+    },
+    "EN-EV6-servo-learning.md": {
+      "bytes": 1521,
+      "hash": "e5dc647e8c5904625c7524b215f778bfe9291b34c670c9b271fd325cfe773e63"
     },
     "EN-Enable-Carrot-Vision.md": {
       "bytes": 2512,
@@ -505,6 +513,10 @@
       "bytes": 1905,
       "hash": "17dfdfbd24de8c71f975450f198ba7db6bbcd9a5b152a8ca70c673d877eab8dd"
     },
+    "EN-Reset-EV6-servo-learning.md": {
+      "bytes": 1315,
+      "hash": "31c0f0d450efe7da697bcf2eabe1f1e5a189b2c350d4ac1b8662f8feaa264b99"
+    },
     "EN-Right-lane-change-distance-before-a-turn-(m).md": {
       "bytes": 2964,
       "hash": "56d2f41d4360fda11c9d480efe7b1231814b7f5bdeff1c872d3ada33a480c902"
@@ -752,6 +764,18 @@
     "KO-CustomSteerRatiox0.1(0).md": {
       "bytes": 2575,
       "hash": "e9064a3f5fd18127f2b2376b913ebd5e5eb75af1c16280fe8009392150119a21"
+    },
+    "KO-EV6-서보-자동-학습.md": {
+      "bytes": 1668,
+      "hash": "7e6ab179e1c96baa1d0074b2cd33419d3f265af4802b19eeec3e6faebe8adee3"
+    },
+    "KO-EV6-서보-학습-초기화.md": {
+      "bytes": 1355,
+      "hash": "3670b63c4adc555f556d09cc444d7bbfa1ec0f7e81fffdd3b5ab3630ef9259d0"
+    },
+    "KO-EV6-조향각-서보.md": {
+      "bytes": 1658,
+      "hash": "a83edf150b4b22d7fbdede622b53f60571c2b9a4b30a1a50408111be2b51a615"
     },
     "KO-HDP-사용(CCNC).md": {
       "bytes": 1931,
@@ -1378,8 +1402,8 @@
       "hash": "cf252cd5e267e23e89b3ed9a3beb8339cca6e3f5708b9d9e9da208a15c8d423f"
     },
     "Settings-Catalog.md": {
-      "bytes": 113529,
-      "hash": "11417daf2f1c36d945098d6463c8c416f1a5b305f9e09125f6bd11e4e4e840e4"
+      "bytes": 115258,
+      "hash": "5c37d876fb9e3673bf57a21aaae2bfeaa31a197aa3098be9435e05e4c18f26d3"
     },
     "ZH-ATC-自动转向控制.md": {
       "bytes": 2106,
@@ -1416,6 +1440,14 @@
     "ZH-Comma-Pedal纵向控制.md": {
       "bytes": 2240,
       "hash": "dc26808f84138f78a1593b0e67210125af9472c46eb69441629910ac41d0e8e6"
+    },
+    "ZH-EV6-伺服自动学习.md": {
+      "bytes": 1514,
+      "hash": "0d0426735a27ca1deacec4cc861a438268f7041caac96840d7a4d2df5917cf1d"
+    },
+    "ZH-EV6-角度伺服.md": {
+      "bytes": 1513,
+      "hash": "0faf14d994722537d03be1022cfa3ef849826d376826c97ad9c384acb833cef1"
     },
     "ZH-External-HUD-Camera-View-Mode(0).md": {
       "bytes": 1490,
@@ -1500,6 +1532,14 @@
     "ZH-TW-Comma-Pedal縱向控制.md": {
       "bytes": 2243,
       "hash": "3ca7d83d2d441c79b8e72dcbed85dc4da9375f6bdd36dba16a9227f643ed46ef"
+    },
+    "ZH-TW-EV6-伺服自動學習.md": {
+      "bytes": 1526,
+      "hash": "0d9f37abf114dfbca31dfb0b2825123d203cb2ed36334aa21b12572ff7c09d2c"
+    },
+    "ZH-TW-EV6-角度伺服.md": {
+      "bytes": 1531,
+      "hash": "48646ee3c586e9f88242f26c814cfba010f864d9b1d6768c1cfc7d47f6b65fe0"
     },
     "ZH-TW-External-HUD-Camera-View-Mode(0).md": {
       "bytes": 1889,
@@ -1824,6 +1864,10 @@
     "ZH-TW-橫向MPC運動代價(7).md": {
       "bytes": 1939,
       "hash": "f6a7c1232f3f06d0b8f6dd9245e432ea3e52849bbcef8ea9cf9ed4434118147e"
+    },
+    "ZH-TW-清除-EV6-伺服學習.md": {
+      "bytes": 1288,
+      "hash": "c1b89a1f7b63b87928fa87c7a4c5c70adcc262c997546169275f7293aa679002"
     },
     "ZH-TW-特斯拉-CAN-紅燈停車.md": {
       "bytes": 3040,
@@ -2517,6 +2561,10 @@
       "bytes": 1176,
       "hash": "aea116f385103a36f7490569efe37b63cbf9dfd0959fe0447f44181056b8710c"
     },
+    "ZH-清除-EV6-伺服学习.md": {
+      "bytes": 1288,
+      "hash": "a64c40cf8fcc52ad953831e529afd065f14f38d2f3ed50540797a0e96b92399c"
+    },
     "ZH-特斯拉-CAN-红灯停车.md": {
       "bytes": 3025,
       "hash": "dd9770db1a17a52660dc39ee026826dfc6630aebaed175441278126f96a686fe"
@@ -2752,7 +2800,7 @@
   },
   "review": {
     "current": 27,
-    "needs_review": 144
+    "needs_review": 147
   },
   "schemaVersion": 1,
   "settings": {
@@ -4863,6 +4911,99 @@
       },
       "reviewStatus": "needs_review",
       "semanticHash": "0aab8f5fa0c29c37fd4b650cd2a25ffe0451f1c62b9f8fcbcb386721f8c81218"
+    },
+    "Ev6AngleServo": {
+      "group": "STEER_FEEL",
+      "locales": {
+        "en": {
+          "anchor": "Ev6AngleServo",
+          "factsHash": "3e24851a5b79b091e2abe2ee16e7cdc649668e4091f9bcea45fd29b612aa7d40",
+          "page": "EN-EV6-angle-servo.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "Ev6AngleServo",
+          "factsHash": "bb7237393ca768da9ac3de59a4112c46a7f323fea698dd8908bdeabe889d5f70",
+          "page": "KO-EV6-조향각-서보.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "Ev6AngleServo",
+          "factsHash": "589c09ebffb5e825567c5a38d3ed05ac08882460774c696fef06607f5dcba2f9",
+          "page": "ZH-EV6-角度伺服.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh-tw": {
+          "anchor": "Ev6AngleServo",
+          "factsHash": "ee1ffd0e591d71ce17e599c2c8afed8d4b72523fa687d3d01e706544b91f229e",
+          "page": "ZH-TW-EV6-角度伺服.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "b21fe9eccbb169a7090e49ff7a16e364f03db90ad363b5f673c456acd34fceda"
+    },
+    "Ev6ServoLearning": {
+      "group": "STEER_FEEL",
+      "locales": {
+        "en": {
+          "anchor": "Ev6ServoLearning",
+          "factsHash": "1c6ae85d72705ac7f29c04fe2e3802dfe8fcfde3c8788e7aa47b1e1368911159",
+          "page": "EN-EV6-servo-learning.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "Ev6ServoLearning",
+          "factsHash": "bbb403deae6e79ceac32d1630eb2c1bc9ff3e98c8486766f52a7fcb3b72a9dec",
+          "page": "KO-EV6-서보-자동-학습.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "Ev6ServoLearning",
+          "factsHash": "2b39df465ac315a08d5c3a18969e35585513ffb712e70094b8ab4ee061e41dc6",
+          "page": "ZH-EV6-伺服自动学习.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh-tw": {
+          "anchor": "Ev6ServoLearning",
+          "factsHash": "eed728f3f1ce931b77cba9aa30b36cd81d6a45b4d5d9cf0e22b016efc25135c0",
+          "page": "ZH-TW-EV6-伺服自動學習.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "dd1fc848d1fea7cd759e9a28b68503ccd1649d161b289b9266cf1a1e12498fb2"
+    },
+    "Ev6ServoLearningReset": {
+      "group": "STEER_FEEL",
+      "locales": {
+        "en": {
+          "anchor": "Ev6ServoLearningReset",
+          "factsHash": "8ff524cb18cce68a59e92df90c739080cd32ded6bee56c48e7225d37b7c2d382",
+          "page": "EN-Reset-EV6-servo-learning.md",
+          "reviewStatus": "needs_review"
+        },
+        "ko": {
+          "anchor": "Ev6ServoLearningReset",
+          "factsHash": "d005fa460d274113d67863b97ba2e76b4b77119f6fd8361e1765eee6d2af47aa",
+          "page": "KO-EV6-서보-학습-초기화.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh": {
+          "anchor": "Ev6ServoLearningReset",
+          "factsHash": "117b544029abb7d386bd25ef80fd7109f4ed4c7abff213487d0b50ed68459bca",
+          "page": "ZH-清除-EV6-伺服学习.md",
+          "reviewStatus": "needs_review"
+        },
+        "zh-tw": {
+          "anchor": "Ev6ServoLearningReset",
+          "factsHash": "2dadd4b85a8ec6af0e7e403ed2930b7a60ddfafc1f3040c5dd8711a014db41ae",
+          "page": "ZH-TW-清除-EV6-伺服學習.md",
+          "reviewStatus": "needs_review"
+        }
+      },
+      "reviewStatus": "needs_review",
+      "semanticHash": "b1cfd66a22e0265e2dbe45cdab082fe9399f7ac70ed6a3a76a2279f835e170ed"
     },
     "FormosaCameraLimit": {
       "group": "DAILY_DRIVING",
